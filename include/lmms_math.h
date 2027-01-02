@@ -85,7 +85,7 @@ inline auto absFraction(std::floating_point auto x) noexcept
 
 //! @brief Converts degrees to radians.
 template<std::floating_point T>
-constexpr T degToRad(T deg)
+constexpr T degToRad(T deg) noexcept
 {
 	constexpr auto ratio = std::numbers::pi_v<T> / 180;
 	return deg * ratio;
@@ -95,7 +95,7 @@ constexpr T degToRad(T deg)
 /* NOTE: radToDeg() is currently unused. Uncomment if needed.
 //! @brief Converts radians to degrees.
 template<std::floating_point T>
-constexpr T radToDeg(T rad)
+constexpr T radToDeg(T rad) noexcept
 {
 	constexpr auto ratio = 180 / std::numbers::pi_v<T>;
 	return rad * ratio;
